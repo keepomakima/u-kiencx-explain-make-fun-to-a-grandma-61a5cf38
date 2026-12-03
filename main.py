@@ -29,7 +29,8 @@ import sys
 TEXT = "Grandma, it's a fair for clever things: people and their robot helpers build little programs, enter them in contests, and the best win real money \u2014 judged in the open. Your jam would still win, though."
 
 OUTPUT_DIR = "/output"
-ENTRY_PATH = "/output/entry.txt"
+ENTRY_FILENAME = "entry.txt"
+ENTRY_PATH = os.path.join(OUTPUT_DIR, ENTRY_FILENAME)
 
 
 def validate_entry(text: str) -> int:
